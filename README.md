@@ -80,4 +80,9 @@ Open to full-time engineering opportunities.
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/moubarak-akamou) · [Engineering Labs](https://github.com/Makamou/cloud-devops-engineering-labs)
+## Connect
+
+- **Portfolio:** [moubarakakamou.com](https://moubarakakamou.com/)
+- **LinkedIn:** [Professional Profile](https://www.linkedin.com/in/moubarak-akamou)
+- **GitHub:** [Engineering Labs](https://github.com/Makamou/cloud-devops-engineering-labs)
+- **Email:** [contact@moubarakakamou.com](mailto:contact@moubarakakamou.com)
